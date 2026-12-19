@@ -18,6 +18,7 @@
 
 ### 变更
 
+- 卸载 `apps/qthealth` 子模块（仓库移交 quanttide-archive 归档；`health.quanttide.com`、`studio.health.quanttide.com` 下线，域名/DNS/OSS 桶已删除）
 
 - 实验室子模块改名：`examples/default` → `examples/quanttide-health-lab`（仓 quanttide-laboratory-of-health-management → quanttide-health-lab）
 - 领域边界细化：个人（全面）/ 家庭（大病管理）/ 企业（共同问题管理），强调健康数据安全（与安全工程协同）
